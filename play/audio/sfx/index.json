@@ -1,0 +1,83 @@
+{
+ "core": [
+  "piece_swap_01",
+  "piece_swap_02",
+  "piece_swap_03",
+  "piece_land_01",
+  "piece_land_02",
+  "piece_land_03",
+  "ui_tap_01",
+  "ui_tap_02",
+  "flour_rustle_01",
+  "flour_puff_01",
+  "flour_puff_02",
+  "rolling_pin_roll",
+  "bird_flutter_01",
+  "bird_flutter_02",
+  "bird_chirp_cute",
+  "oven_whoomph",
+  "oven_crackle",
+  "cake_bomb_sparkle_burst",
+  "cake_bomb_sparkle_burst_alt",
+  "match_pop_01",
+  "match_pop_02",
+  "match_pop_03",
+  "reward_low_bell_01",
+  "reward_low_bell_02",
+  "reward_low_bell_03",
+  "box_open_pop",
+  "box_open_rustle",
+  "bubbling_pot_loop",
+  "bubbling_pot_loop_alt",
+  "jam_splat_01",
+  "jam_splat_02"
+ ],
+ "bakery": [
+  "dough_pat_01",
+  "dough_pat_02",
+  "pastry_pop_01",
+  "pastry_place",
+  "rolling_pin_wood",
+  "flour_bag_rustle",
+  "oven_door",
+  "cake_slice"
+ ],
+ "florist": [
+  "water_drip_01",
+  "water_splash_small",
+  "pipe_water_flow",
+  "pipe_gurgle",
+  "leaves_rustle",
+  "petal_soft_touch",
+  "pot_set_down",
+  "watering_pour"
+ ],
+ "cafe": [
+  "cup_clink_01",
+  "cup_place_saucer",
+  "spoon_stir",
+  "pour_drink",
+  "steam_hiss",
+  "milk_bubble",
+  "beans_shake",
+  "napkin_rustle"
+ ],
+ "toyshop": [
+  "squeaky_toy_01",
+  "squeaky_toy_02",
+  "windup_ratchet",
+  "toy_spring_boing",
+  "wooden_blocks_clack",
+  "toy_xylophone",
+  "marble_roll",
+  "roller_coaster_clack"
+ ],
+ "winter-bakery": [
+  "snow_step_soft",
+  "gingerbread_snap",
+  "cocoa_mug_clink",
+  "frost_sparkle",
+  "fireplace_crackle",
+  "gift_box_open"
+ ]
+}
