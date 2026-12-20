@@ -1,0 +1,3 @@
+[build]
+  command = "echo prebuilt static files, no build"
+  publish = "."
