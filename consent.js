@@ -1,8 +1,8 @@
-/* Shelfkin Town: opt-in cookie consent + Meta Pixel (1714468736945023) for the landing page.
+/* Shelfkin Town: opt-in cookie consent + Meta Pixel (1723814066192991) for the landing page.
    Same keys as the game (/play/, metaPixel.ts): one answer for the whole domain.
    Nothing from Meta loads before "Přijmout měření", never for children under 12. */
 (function () {
-  var PIXEL_ID = "1714468736945023", CONSENT_KEY = "shelfkin.consent.v1", PROFILE_KEY = "shelfkin.town.v1";
+  var PIXEL_ID = "1723814066192991", CONSENT_KEY = "shelfkin.consent.v1", PROFILE_KEY = "shelfkin.town.v1";
   var en = document.documentElement.lang === "en";
   function get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
   function set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
