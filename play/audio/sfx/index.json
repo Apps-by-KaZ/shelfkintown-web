@@ -79,5 +79,32 @@
   "frost_sparkle",
   "fireplace_crackle",
   "gift_box_open"
+ ],
+ "magic": [
+  "cascade_01",
+  "cascade_02",
+  "cascade_03",
+  "cascade_04",
+  "cascade_05",
+  "cascade_06",
+  "cascade_07",
+  "cascade_08",
+  "cascade_clear",
+  "cascade_bonus",
+  "magic_sparkle_1",
+  "magic_sparkle_2",
+  "wand_wave",
+  "enchant_shimmer",
+  "level_up_sparkle",
+  "unicorn_glissando",
+  "firefly_twinkle",
+  "wink_sparkle",
+  "fairy_dust",
+  "wand_glitter",
+  "victory_warm",
+  "level_up_warm",
+  "quest_complete_warm",
+  "perfect_warm",
+  "try_again_warm"
  ]
 }

@@ -16,3 +16,22 @@ Shelfkin Town - music candidates, license and attribution notes (checked 14 Dec 
    Credit: "Teddy Bear Waltz" Kevin MacLeod (incompetech.com), Licensed under Creative Commons: By Attribution 4.0 License, https://creativecommons.org/licenses/by/4.0/
 
 Files in this folder: OGA page snapshots (01, 02), album Credits.txt files, incompetech licenses + FAQ pages, CC BY 4.0 legal code.
+
+--- New magical & combo SFX added 28 Dec 2026 (apps/web/public/audio/sfx/magic/) ---
+
+04 Pocket Cascades (Marimba 01-08, Marimba_clear, Dew_bonus)
+   Source: https://pocketcascades.itch.io/pocket-cascades
+   License: Pocket Cascades Audio License v1.0 (worldwide, perpetual, royalty-free for personal and commercial games; credit optional; license copy in LICENSES/sfx/pocket-cascades-LICENSE.txt).
+
+05 Cozy Magic SFX by Spaceyyy (magic-sparkle-1/2, wand-wave-1, enchant-shimmer-2, level-up-sparkle-1, unicorn-glissando, firefly-twinkle)
+   Source: https://hiimspaceyyy.itch.io/cozy-magic-sfx
+   License: Cozy Magic SFX asset license (personal and commercial games, modify allowed, no royalties; credit optional: "Cozy Magic SFX by Spaceyyy"; license copy in LICENSES/sfx/cozy-magic-sfx-LICENSE.txt).
+
+06 Cozy Jingles by Bramble & Byte / Spaceyyy (victory-warm, level-up-warm, quest-complete-warm, perfect-warm, try-again-warm)
+   Source: https://hiimspaceyyy.itch.io/cozy-jingles
+   License: Cozy Jingles asset license (personal and commercial games, modify allowed, no royalties; credit optional: "Cozy Jingles by Bramble & Byte"; license copy in LICENSES/sfx/cozy-jingles-LICENSE.txt).
+
+07 Freesound CC0 Magical Sparkles (converted to MP3 / trimmed)
+   - Cartoon Wink Magic Sparkle by MLaudio: https://freesound.org/people/MLaudio/sounds/511485/ (CC0 1.0 Public Domain)
+   - Fairy Dust Magic by jacksonacademyashmore: https://freesound.org/people/jacksonacademyashmore/sounds/440716/ (CC0 1.0 Public Domain)
+   - Magic Wand Glitter by qubodup: https://freesound.org/people/qubodup/sounds/211624/ (CC0 1.0 Public Domain)

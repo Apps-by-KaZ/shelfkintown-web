@@ -68,3 +68,28 @@ winter-bakery,cocoa_mug_clink,sfx/winter-bakery/cocoa_mug_clink.ogg,100 CC0 SFX 
 winter-bakery,frost_sparkle,sfx/winter-bakery/frost_sparkle.ogg,Magic Spell SFX,magical_4.ogg,https://opengameart.org/content/magic-spell-sfx,CC0,none,icy sparkle,2.41
 winter-bakery,fireplace_crackle,sfx/winter-bakery/fireplace_crackle.wav,Fireplace Sound loop (pagdev),fire.wav,https://opengameart.org/content/fireplace-sound-loop,CC0,none,fireplace crackle (~29 s),29.26
 winter-bakery,gift_box_open,sfx/winter-bakery/gift_box_open.ogg,100 CC0 SFX (rubberduck),wooded_box_open.ogg,https://opengameart.org/content/100-cc0-sfx,CC0,none,gift box open,0.37
+magic,cascade_01,sfx/magic/cascade_01.mp3,Pocket Cascades,Marimba_01_a.wav,https://pocketcascades.itch.io/pocket-cascades,Pocket Cascades Audio License v1.0,optional,"rising marimba combo step 01",0.4
+magic,cascade_02,sfx/magic/cascade_02.mp3,Pocket Cascades,Marimba_02_a.wav,https://pocketcascades.itch.io/pocket-cascades,Pocket Cascades Audio License v1.0,optional,"rising marimba combo step 02",0.4
+magic,cascade_03,sfx/magic/cascade_03.mp3,Pocket Cascades,Marimba_03_a.wav,https://pocketcascades.itch.io/pocket-cascades,Pocket Cascades Audio License v1.0,optional,"rising marimba combo step 03",0.4
+magic,cascade_04,sfx/magic/cascade_04.mp3,Pocket Cascades,Marimba_04_a.wav,https://pocketcascades.itch.io/pocket-cascades,Pocket Cascades Audio License v1.0,optional,"rising marimba combo step 04",0.4
+magic,cascade_05,sfx/magic/cascade_05.mp3,Pocket Cascades,Marimba_05_a.wav,https://pocketcascades.itch.io/pocket-cascades,Pocket Cascades Audio License v1.0,optional,"rising marimba combo step 05",0.4
+magic,cascade_06,sfx/magic/cascade_06.mp3,Pocket Cascades,Marimba_06_a.wav,https://pocketcascades.itch.io/pocket-cascades,Pocket Cascades Audio License v1.0,optional,"rising marimba combo step 06",0.4
+magic,cascade_07,sfx/magic/cascade_07.mp3,Pocket Cascades,Marimba_07_a.wav,https://pocketcascades.itch.io/pocket-cascades,Pocket Cascades Audio License v1.0,optional,"rising marimba combo step 07",0.4
+magic,cascade_08,sfx/magic/cascade_08.mp3,Pocket Cascades,Marimba_08_a.wav,https://pocketcascades.itch.io/pocket-cascades,Pocket Cascades Audio License v1.0,optional,"rising marimba combo step 08",0.4
+magic,cascade_clear,sfx/magic/cascade_clear.mp3,Pocket Cascades,Marimba_clear.wav,https://pocketcascades.itch.io/pocket-cascades,Pocket Cascades Audio License v1.0,optional,"marimba cascade clear",0.6
+magic,cascade_bonus,sfx/magic/cascade_bonus.mp3,Pocket Cascades,Dew_bonus.wav,https://pocketcascades.itch.io/pocket-cascades,Pocket Cascades Audio License v1.0,optional,"dew cascade bonus",0.7
+magic,magic_sparkle_1,sfx/magic/magic_sparkle_1.mp3,Cozy Magic SFX (Spaceyyy),magic-sparkle-1.wav,https://hiimspaceyyy.itch.io/cozy-magic-sfx,Cozy Magic SFX License,optional,"magical sparkle 1",0.8
+magic,magic_sparkle_2,sfx/magic/magic_sparkle_2.mp3,Cozy Magic SFX (Spaceyyy),magic-sparkle-2.wav,https://hiimspaceyyy.itch.io/cozy-magic-sfx,Cozy Magic SFX License,optional,"magical sparkle 2",1.0
+magic,wand_wave,sfx/magic/wand_wave.mp3,Cozy Magic SFX (Spaceyyy),wand-wave-1.wav,https://hiimspaceyyy.itch.io/cozy-magic-sfx,Cozy Magic SFX License,optional,"wand wave swoosh",0.8
+magic,enchant_shimmer,sfx/magic/enchant_shimmer.mp3,Cozy Magic SFX (Spaceyyy),enchant-shimmer-2.wav,https://hiimspaceyyy.itch.io/cozy-magic-sfx,Cozy Magic SFX License,optional,"enchant shimmer",1.2
+magic,level_up_sparkle,sfx/magic/level_up_sparkle.mp3,Cozy Magic SFX (Spaceyyy),level-up-sparkle-1.wav,https://hiimspaceyyy.itch.io/cozy-magic-sfx,Cozy Magic SFX License,optional,"level up sparkle",1.4
+magic,unicorn_glissando,sfx/magic/unicorn_glissando.mp3,Cozy Magic SFX (Spaceyyy),unicorn-glissando.wav,https://hiimspaceyyy.itch.io/cozy-magic-sfx,Cozy Magic SFX License,optional,"unicorn glissando",1.2
+magic,firefly_twinkle,sfx/magic/firefly_twinkle.mp3,Cozy Magic SFX (Spaceyyy),firefly-twinkle.wav,https://hiimspaceyyy.itch.io/cozy-magic-sfx,Cozy Magic SFX License,optional,"firefly twinkle",0.9
+magic,wink_sparkle,sfx/magic/wink_sparkle.mp3,Freesound (MLaudio),511485.mp3,https://freesound.org/people/MLaudio/sounds/511485/,CC0 1.0,none,"cartoon wink magic sparkle",1.1
+magic,fairy_dust,sfx/magic/fairy_dust.mp3,Freesound (jacksonacademyashmore),440716.mp3,https://freesound.org/people/jacksonacademyashmore/sounds/440716/,CC0 1.0,none,"fairy dust magic shimmer",2.6
+magic,wand_glitter,sfx/magic/wand_glitter.mp3,Freesound (qubodup),211624.mp3,https://freesound.org/people/qubodup/sounds/211624/,CC0 1.0,none,"magic wand glitter trimmed",2.2
+magic,victory_warm,sfx/magic/victory_warm.mp3,Cozy Jingles (Bramble & Byte),victory-warm.wav,https://hiimspaceyyy.itch.io/cozy-jingles,Cozy Jingles License,optional,"warm victory jingle",2.2
+magic,level_up_warm,sfx/magic/level_up_warm.mp3,Cozy Jingles (Bramble & Byte),level-up-warm.wav,https://hiimspaceyyy.itch.io/cozy-jingles,Cozy Jingles License,optional,"warm level up jingle",1.5
+magic,quest_complete_warm,sfx/magic/quest_complete_warm.mp3,Cozy Jingles (Bramble & Byte),quest-complete-warm.wav,https://hiimspaceyyy.itch.io/cozy-jingles,Cozy Jingles License,optional,"warm quest complete jingle",1.8
+magic,perfect_warm,sfx/magic/perfect_warm.mp3,Cozy Jingles (Bramble & Byte),perfect-warm.wav,https://hiimspaceyyy.itch.io/cozy-jingles,Cozy Jingles License,optional,"warm perfect jingle",1.1
+magic,try_again_warm,sfx/magic/try_again_warm.mp3,Cozy Jingles (Bramble & Byte),try-again-warm.wav,https://hiimspaceyyy.itch.io/cozy-jingles,Cozy Jingles License,optional,"warm try again jingle",1.2

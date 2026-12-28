@@ -1,0 +1,7 @@
+Pocket Cascades • Audio license v1.0
+
+The publisher grants each lawful recipient of this edition a non-exclusive, worldwide, perpetual, royalty-free license to edit and incorporate its WAV sounds into any number of personal or commercial games, apps, films, videos, live performances and other finished works. Credit is optional. No additional payment is due per project or sale.
+
+You may share the source sounds privately with collaborators only as needed to make your project. They need their own copy to use the files elsewhere. You may distribute the sounds embedded in finished works, including builds in which the engine stores individual audio files. Do not distribute or sell the standalone sounds, lightly modified copies, sample libraries or competing sound packs. Do not register the samples in automated ownership or content-claim systems.
+
+This grant covers only the included WAV files and only rights the publisher can grant. The demo player and preview recording are for auditioning only. No exclusive rights are promised.
